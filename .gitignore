@@ -1,0 +1,18 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
+
+# Datos (licencia de MovieLens: no redistribuir)
+/data/
+
+/runs/
+
+.env
+
+.ruff_cache/
+.pytest_cache/
